@@ -1,0 +1,16 @@
+name: bahrani_qr_app
+description: Bahrani QR Decryptor App
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ">=2.17.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  mobile_scanner: ^3.5.4
+  encrypt: ^5.0.1
+
+flutter:
+  uses-material-design: true
